@@ -1,0 +1,25 @@
+{
+  "name": "poe1cn-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PoE1 Tencent-CN data pipeline (PowerShell): session login, snapshot fetch, HTML report, PoB export, warehouse SQLite. Data directories are local state and are not part of this package.",
+  "license": "MIT",
+  "files": [
+    "PoE1CN.ps1",
+    "PoE1CN.bat",
+    "PoE1CN-Tool.ps1",
+    "一键更新并打开报告.bat",
+    "打开工具.bat",
+    "打开最新报告.bat",
+    "生成并打开PoB构建.bat",
+    "lib",
+    "tools",
+    "docs",
+    "config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "selftest": "powershell -NoProfile -ExecutionPolicy Bypass -File tests/check-syntax.ps1"
+  }
+}

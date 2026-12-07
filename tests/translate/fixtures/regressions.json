@@ -1,0 +1,731 @@
+{
+    "snapshotId":  "20261202-124925",
+    "schema":  1,
+    "equipmentItems":  [
+                           {
+                               "itemKey":  "3de16dd039d4087ffa0fb4b8d9fe162e75149c35aec19d57d01f8dde0d868e18",
+                               "typeLine":  "蛛丝之袍",
+                               "rarity":  "unique",
+                               "locationKind":  "equipment",
+                               "baseType":  "Spidersilk Robe",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Socketed Gems are Supported by Level 29 Added Chaos Damage Support",
+                                                "+28 to Intelligence",
+                                                "238% increased Energy Shield",
+                                                "10% increased maximum Life",
+                                                "Blood Magic"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "ec681ca9cc1442072ab49ece84de1c8f52b46ca706c2bf19f372c46c30f89834",
+                               "typeLine":  "巨灵胫甲",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Goliath Greaves",
+                               "name":  "",
+                               "implicit":  [
+                                                "7% increased Life Regeneration rate",
+                                                "+6% to Chaos Resistance"
+                                            ],
+                               "explicit":  [
+                                                "33% increased Armour",
+                                                "+119 to maximum Life",
+                                                "Regenerate 1 Life per second",
+                                                "+21% to Chaos Resistance",
+                                                "30% increased Movement Speed",
+                                                "15% increased Stun and Block Recovery"
+                                            ],
+                               "crafted":  [
+                                               "+33% to Fire Resistance"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "c80c2114088dad19921992cd0d4f03e63076a773e98590c92a66414e19db9445",
+                               "typeLine":  "鞭笞的犰狳之石英药剂",
+                               "rarity":  "magic",
+                               "locationKind":  "equipment",
+                               "baseType":  "Quartz Flask",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Gain 3 Charge when you are Hit by an Enemy",
+                                                "57% increased Armour during Effect"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+                                               "+10% chance to Suppress Spell Damage",
+                                               "Phasing"
+                                           ],
+                               "enchant":  [
+                                               "Used when Charges reach full"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "a650bbd3a24f8bd37ea274790eb9901d0693b16993db8ef98666c81df2aaa995",
+                               "typeLine":  "双玉戒指",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Two-Stone Ring",
+                               "name":  "",
+                               "implicit":  [
+                                                "+15% to Cold and Lightning Resistances"
+                                            ],
+                               "explicit":  [
+                                                "+24 to Strength",
+                                                "Adds 6 to 15 Physical Damage to Attacks",
+                                                "+26 to maximum Mana",
+                                                "+15% to all Elemental Resistances",
+                                                "+18% to Cold and Chaos Resistances"
+                                            ],
+                               "crafted":  [
+                                               "+52 to maximum Life"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "2195ff4db81853a8947cd311c1e7ec08f054febe1427aef9673a8703da7d8646",
+                               "typeLine":  "鞭笞的鸮鹦鹉之硫磺药剂",
+                               "rarity":  "magic",
+                               "locationKind":  "equipment",
+                               "baseType":  "Sulphur Flask",
+                               "name":  "",
+                               "implicit":  [
+                                                "Creates Consecrated Ground on Use"
+                                            ],
+                               "explicit":  [
+                                                "Gain 3 Charge when you are Hit by an Enemy",
+                                                "58% reduced Effect of Curses on you during Effect"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+                                               "40% increased Damage"
+                                           ],
+                               "enchant":  [
+                                               "Used when Charges reach full"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "3aa7346223aa13c4da7ba73e8bec5ef6d5d3d969e53444aea11e5166846c2f0e",
+                               "typeLine":  "沸腾的封闭之永恒生命药剂",
+                               "rarity":  "magic",
+                               "locationKind":  "equipment",
+                               "baseType":  "Eternal Life Flask",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "66% reduced Amount Recovered",
+                                                "Instant Recovery",
+                                                "Grants Immunity to Bleeding for 7 seconds if used while Bleeding",
+                                                "Grants Immunity to Corrupted Blood for 7 seconds if used while affected by Corrupted Blood"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "190e17c7d0e9d9d96e7605cca709a78c7f5c83757c4582f2530dc19bb86654f2",
+                               "typeLine":  "受虐者的底石之水银药剂",
+                               "rarity":  "magic",
+                               "locationKind":  "equipment",
+                               "baseType":  "Quicksilver Flask",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Gain 2 Charge when you are Hit by an Enemy",
+                                                "63% increased Block and Stun Recovery during Effect"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+                                               "40% increased Movement Speed"
+                                           ],
+                               "enchant":  [
+                                               "Used when Charges reach full"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "7ef7673b09d372d57009591ff43e2855301251645c239893941e9a09e43fbe41",
+                               "typeLine":  "石英短杖",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Quartz Sceptre",
+                               "name":  "",
+                               "implicit":  [
+                                                "20% increased Elemental Damage"
+                                            ],
+                               "explicit":  [
+                                                "+9 to Intelligence",
+                                                "20% increased Spell Damage",
+                                                "+12% to Global Critical Strike Multiplier",
+                                                "20% chance to Freeze"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "4804c9940a8a2f72a8a23e24bd8aa960cb63968705973d62605a35d8dd98d851",
+                               "typeLine":  "威能短杖",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Sekhem",
+                               "name":  "",
+                               "implicit":  [
+                                                "18% increased Elemental Damage"
+                                            ],
+                               "explicit":  [
+                                                "44% increased Spell Damage",
+                                                "Adds 2 to 46 Lightning Damage",
+                                                "Adds 11 to 24 Fire Damage to Spells",
+                                                "11% increased Cast Speed",
+                                                "24% chance to Shock"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "cff2990f11f3f9385cf080e2dfb64e9c73ac9aa0b74bb975de803553a1858980",
+                               "typeLine":  "紫晶戒指",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Amethyst Ring",
+                               "name":  "",
+                               "implicit":  [
+                                                "+22% to Chaos Resistance"
+                                            ],
+                               "explicit":  [
+                                                "+24 to Dexterity",
+                                                "+397 to Accuracy Rating",
+                                                "+83 to maximum Life",
+                                                "+44 to maximum Mana",
+                                                "+40% to Chaos Resistance"
+                                            ],
+                               "crafted":  [
+                                               "+28 to maximum Energy Shield"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "37e84bafb9c3d488f12220d3e0ed558be54874989789f3d2e10107d1666febbb",
+                               "typeLine":  "召集法杖",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Convoking Wand",
+                               "name":  "",
+                               "implicit":  [
+                                                "Minions deal 30% increased Damage"
+                                            ],
+                               "explicit":  [
+                                                "Adds 4 to 103 Lightning Damage to Spells",
+                                                "+31% to Global Critical Strike Multiplier",
+                                                "+1 to Level of all Minion Skill Gems",
+                                                "Minions deal 38% increased Damage",
+                                                "Minions have 17% increased Attack and Cast Speed"
+                                            ],
+                               "crafted":  [
+                                               "Trigger a Socketed Spell when you Use a Skill, with a 8 second Cooldown",
+                                               "Spells Triggered this way have 150% more Cost"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "ea39443ff90ec010cb8ea74db71d64b4ef42b2bb6ecac0a6a5d32e776f0e31da",
+                               "typeLine":  "坚岩药剂",
+                               "rarity":  "unique",
+                               "locationKind":  "equipment",
+                               "baseType":  "Granite Flask",
+                               "name":  "Rumi\u0027s Concoction",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "+10% Chance to Block Attack Damage during Effect",
+                                                "+6% Chance to Block Spell Damage during Effect"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+                                               "+1500 to Armour"
+                                           ],
+                               "enchant":  [
+                                               "Used when Charges reach full"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "1c7676849b1c870a8b27878e6335376f7721451b316cbb2ffbd735ef52e8ce7c",
+                               "typeLine":  "全罩战盔",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Fluted Bascinet",
+                               "name":  "",
+                               "implicit":  [
+                                                "16% increased Duration of Ailments on Enemies",
+                                                "10% increased Vulnerability Curse Effect"
+                                            ],
+                               "explicit":  [
+                                                "+16 to Strength",
+                                                "+113 to maximum Life",
+                                                "Regenerate 29 Life per second",
+                                                "+2 to Level of all Minion Skill Gems"
+                                            ],
+                               "crafted":  [
+                                               "+25 to Intelligence"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "213d43e2b74b31f40789567f219c24091ae5fa4e6773617e690e0669a9e9994f",
+                               "typeLine":  "桤木刺盾",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Alder Spiked Shield",
+                               "name":  "",
+                               "implicit":  [
+                                                "+3% chance to Suppress Spell Damage"
+                                            ],
+                               "explicit":  [
+                                                "37% increased Evasion and Energy Shield",
+                                                "+118 to maximum Life",
+                                                "+43% to Cold Resistance",
+                                                "15% increased Stun and Block Recovery",
+                                                "Reflects 37 Physical Damage to Melee Attackers",
+                                                "Recover 4% of Life when you Block"
+                                            ],
+                               "crafted":  [
+                                               "+15% to Lightning and Chaos Resistances"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "cca671f31c73cdffa4bbb15107861c7c6f2e853e1f4c355dff6b4fd0aaee904a",
+                               "typeLine":  "深渊腰带",
+                               "rarity":  "unique",
+                               "locationKind":  "equipment",
+                               "baseType":  "Stygian Vise",
+                               "name":  "Darkness Enthroned",
+                               "implicit":  [
+                                                "Has 1 Abyssal Sockets"
+                                            ],
+                               "explicit":  [
+                                                "Has 1 Abyssal Sockets",
+                                                "93% increased Effect of Socketed Abyss Jewels"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "a91c634a70c9b6baed47719f5351a7fd43c7709716dbd5cdf33b029781799026",
+                               "typeLine":  "鹰妖皮手套",
+                               "rarity":  "rare",
+                               "locationKind":  "equipment",
+                               "baseType":  "Harpyskin Gloves",
+                               "name":  "",
+                               "implicit":  [
+                                                "Hits have 33% chance to ignore Enemy Physical Damage Reduction",
+                                                "Minions deal 14% increased Damage"
+                                            ],
+                               "explicit":  [
+                                                "+31 to Dexterity",
+                                                "+56 to maximum Life",
+                                                "+43% to Fire Resistance",
+                                                "+45% to Lightning Resistance"
+                                            ],
+                               "crafted":  [
+                                               "18% increased Armour and Evasion",
+                                               "+12 to maximum Life"
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "1968cc33ab9253c0e65c65bba41e70299ed1107e29f3555ded8a695d57198d9c",
+                               "typeLine":  "黑曜护身符",
+                               "rarity":  "unique",
+                               "locationKind":  "equipment",
+                               "baseType":  "Onyx Amulet",
+                               "name":  "Ashes of the Stars",
+                               "implicit":  [
+                                                "+15 to all Attributes"
+                                            ],
+                               "explicit":  [
+                                                "5% increased Experience Gain of Gems",
+                                                "+1 to Level of all Skill Gems",
+                                                "+24% to Quality of all Skill Gems"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+                                               "Allocates Death Attunement"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "7afdd181f676e46258fb6ed7a7f38ebd12ff92af938df9e4704f95d204d0fb6f",
+                               "typeLine":  "大型星团珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Large Cluster Jewel",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Added Small Passive Skills also grant: Regenerate 0.1% of Life per Second",
+                                                "1 Added Passive Skill is Call to the Slaughter",
+                                                "1 Added Passive Skill is Feasting Fiends",
+                                                "1 Added Passive Skill is Skeletal Atrophy"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+                                               "Adds 8 Passive Skills",
+                                               "2 Added Passive Skills are Jewel Sockets",
+                                               "Added Small Passive Skills grant: Minions deal 10% increased Damage"
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "cb7f3cea7fce0b8b2da49ecbcec65e5095561f44eeed89bd5879939cfcdd2f2a",
+                               "typeLine":  "苍白之凝珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Ghastly Eye Jewel",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Minions Leech 0.4% of Damage as Life",
+                                                "Minions have 12% chance to Poison Enemies on Hit",
+                                                "Minions deal 14 to 22 additional Chaos Damage",
+                                                "Minions Regenerate 22 Life per second"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "5ab3a23598a3b3080b17a7bf109bd133a01695ad1f7c9220944332f2acf86a1a",
+                               "typeLine":  "苍白之凝珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Ghastly Eye Jewel",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "+12 to Dexterity",
+                                                "+67 to Armour",
+                                                "Minions have 13% chance to Poison Enemies on Hit",
+                                                "Minions deal 3 to 5 additional Chaos Damage"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "c9f7f3ee957d784629b9975895aee7dec714f432a1a7d33cd341a530730766d9",
+                               "typeLine":  "苍白之凝珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Ghastly Eye Jewel",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "+24 to maximum Life",
+                                                "Minions Leech 0.35% of Damage as Life",
+                                                "Minions have 13% chance to Poison Enemies on Hit",
+                                                "Minions deal 8 to 12 additional Chaos Damage"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "0bf1dc0f7c840383860e1ed9e531a8917da4e76e31272380f98f20eaa168c63f",
+                               "typeLine":  "苍白之凝珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Ghastly Eye Jewel",
+                               "name":  "",
+                               "implicit":  [
+                                                "4% increased Damage"
+                                            ],
+                               "explicit":  [
+                                                "+26 to maximum Life",
+                                                "Minions have 12% chance to Poison Enemies on Hit",
+                                                "Minions deal 12 to 18 additional Chaos Damage",
+                                                "Minions have 3% chance to Blind on Hit with Attacks"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "9e8a12ad200a8f7d7edf111132ae38510dd1ac05488ecc882af58cd1cc64a2e6",
+                               "typeLine":  "苍白之凝珠宝",
+                               "rarity":  "unique",
+                               "locationKind":  "tree",
+                               "baseType":  "Ghastly Eye Jewel",
+                               "name":  "Amanamu\u0027s Gaze",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "+7 to all Attributes",
+                                                "Minions have +6% to Damage over Time Multiplier per Ghastly Eye Jewel affecting you, up to a maximum of +30%"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+
+                                           ],
+                               "unmatchedMod":  0
+                           },
+                           {
+                               "itemKey":  "619fcfdc1d0b6488095e50cfb2ad739bf3fe09a531f1ccbd9c77f5cd2b094404",
+                               "typeLine":  "小型星团珠宝",
+                               "rarity":  "rare",
+                               "locationKind":  "tree",
+                               "baseType":  "Small Cluster Jewel",
+                               "name":  "",
+                               "implicit":  [
+
+                                            ],
+                               "explicit":  [
+                                                "Added Small Passive Skills also grant: +4 to Dexterity",
+                                                "Added Small Passive Skills also grant: +4% to Fire Resistance",
+                                                "Added Small Passive Skills also grant: +9 to Maximum Mana",
+                                                "1 Added Passive Skill is Enduring Composure"
+                                            ],
+                               "crafted":  [
+
+                                           ],
+                               "fractured":  [
+
+                                             ],
+                               "utility":  [
+
+                                           ],
+                               "enchant":  [
+                                               "Adds 2 Passive Skills",
+                                               "Added Small Passive Skills grant: 15% increased Armour"
+                                           ],
+                               "unmatchedMod":  0
+                           }
+                       ]
+}

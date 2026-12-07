@@ -1,0 +1,22 @@
+{
+  "unknownUnique": "秽生血誓",
+  "multiLine": {
+    "input": "+15% 所有元素抗性\n+15% 闪电抗性",
+    "expect": [ "+15% to all Elemental Resistances", "+15% to Lightning Resistance" ]
+  },
+  "ruleCases": [
+    { "name": "sign-positive", "category": "explicit", "input": "+15% 所有元素抗性", "expect": "+15% to all Elemental Resistances" },
+    { "name": "sign-negative-prefix-kept", "category": "explicit", "input": "-18% 冰霜抗性", "expectUnmatched": true },
+    { "name": "range-values", "category": "explicit", "input": "+(10-20)% 火焰抗性", "expect": "+(10-20)% to Fire Resistance" },
+    { "name": "range-split-format", "category": "explicit", "input": "+(10-20) 最大生命", "expect": "+(10-20) to maximum Life" },
+    { "name": "utility-phasing", "category": "utility", "input": "迷踪状态", "expect": "Phasing" },
+    { "name": "utility-bracket-ref", "category": "utility", "input": "[PlayerItemRarity|物品稀有度] +30%", "expectUnmatched": true },
+    { "name": "cluster-english-remainder", "category": "enchant", "input": "增加的小天赋获得：Minions deal 10% increased Damage", "expect": "Added Small Passive Skills grant: Minions deal 10% increased Damage" },
+    { "name": "cluster-chinese-remainder", "category": "enchant", "input": "增加的小天赋获得：+8% 火焰抗性", "expect": "Added Small Passive Skills grant: +8% to Fire Resistance" },
+    { "name": "socketed-gem-support", "category": "explicit", "input": "镶嵌的宝石被 29 级 [SupportAddedChaosDamage::29|附加混沌伤害（辅）] 辅助", "expect": "Socketed Gems are Supported by Level 29 Added Chaos Damage Support" },
+    { "name": "flask-armour-during-effect", "category": "explicit", "input": "生效期间，护甲提高 57%", "expect": "57% increased Armour during Effect" },
+    { "name": "bleed-duration-reduced", "category": "explicit", "input": "你受到的流血持续时间缩短 31%", "expect": "31% reduced Bleed Duration on you" },
+    { "name": "no-cross-contamination-lightning", "category": "explicit", "input": "+15% 闪电抗性", "expect": "+15% to Lightning Resistance" },
+    { "name": "no-cross-contamination-chaos", "category": "explicit", "input": "+15% 混沌抗性", "expect": "+15% to Chaos Resistance" }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "baseUrl": "https://poe.game.qq.com",
+  "accountName": "YourAccount#0000",
+  "characterName": "YourCharacter",
+  "league": "S31赛季",
+  "realm": "pc",
+  "sessionFile": "session.txt",
+  "requestDelayMs": 800,
+  "maxRetries": 3,
+  "timeoutSec": 40,
+  "maxSnapshots": 240,
+  "includeHiddenStashTabs": true,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "extraHeaders": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
+    "origin": "https://poe.game.qq.com"
+  },
+  "translate": {
+    "csvDir": "D:\\PoeCharm\\Data\\Translate\\zh-rCN",
+    "autoSyncHours": 24,
+    "catalogUrls": {
+      "items": "https://poe.game.qq.com/api/trade/data/items",
+      "stats": "https://poe.game.qq.com/api/trade/data/stats",
+      "static": "https://poe.game.qq.com/api/trade/data/static"
+    }
+  },
+  "warehouse": {
+    "pythonExe": "python",
+    "autoUpdate": true,
+    "autoBuildDb": true,
+    "autoExportCsv": false
+  },
+  "snapshotRetention": {
+    "maxSnapshots": 240,
+    "compressAfter": 30
+  },
+  "pobExe": "D:\\PoeCharm\\PathOfBuildingCommunity-Portable\\Path of Building.exe",
+  "pobBuildsDir": "D:\\PoeCharm\\PathOfBuildingCommunity-Portable\\Builds\\国服自动导入"
+}

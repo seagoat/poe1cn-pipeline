@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>流放1国服数据工具 · 浏览器导出书签</title>
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px 18px 48px; background: #0f141c; color: #e8eef7;
+  font-family: "Microsoft YaHei UI", "Microsoft YaHei", "Segoe UI", sans-serif; line-height: 1.65; }
+.wrap { max-width: 980px; margin: 0 auto; }
+h1 { font-size: 24px; margin: 0 0 10px; }
+h2 { font-size: 17px; margin: 0 0 10px; color: #cfe0ff; }
+p { margin: 8px 0; }
+.intro { color: #a9b8cc; }
+.panel { background: #171e29; border: 1px solid #263244; border-radius: 10px; padding: 18px 20px; margin: 16px 0; }
+.panel.warn { border-color: #4a3a1f; background: #1d1a12; }
+.download { text-align: center; background: #131b26; }
+.bookmarklet { display: inline-block; padding: 14px 26px; border-radius: 8px; background: #2563eb; color: #fff;
+  font-size: 17px; font-weight: 600; text-decoration: none; cursor: grab; box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35); }
+.bookmarklet:hover { background: #1d4ed8; }
+.row { margin-top: 14px; display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap; }
+button { padding: 7px 16px; border-radius: 6px; border: 1px solid #33415a; background: #1e2736; color: #cfe0ff;
+  cursor: pointer; font-size: 13px; }
+button:hover { background: #253247; }
+code, pre { font-family: Consolas, "Courier New", monospace; }
+pre { background: #0b0f15; border: 1px solid #263244; border-radius: 8px; padding: 12px 14px;
+  overflow-x: auto; font-size: 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; }
+ol.steps { margin: 0; padding-left: 22px; }
+ol.steps li { margin: 7px 0; }
+ul { margin: 0; padding-left: 22px; }
+ul li { margin: 6px 0; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.two-col .panel { margin: 0; }
+footer { margin-top: 26px; color: #74849b; font-size: 12px; text-align: center; }
+.muted { color: #8fa0b8; }
+@media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>浏览器导出书签（无需 Cookie 的兜底方案）</h1>
+<p class="intro">当 session.txt 里的 POESESSID 失效或没有配置时，可以在已登录的浏览器里用这个书签导出数据，再回到工具窗口导入成标准快照。</p>
+</header>
+
+<section class="panel download">
+<h2>拖我到书签栏</h2>
+<a id="bookmarklet-link" class="bookmarklet" href="javascript:(async function () { function D(b64) { try { var bin = atob(b64); var bytes = new Uint8Array(bin.length); for (var i = 0; i &lt; bin.length; i++) { bytes[i] = bin.charCodeAt(i); } if (typeof TextDecoder !== &quot;undefined&quot;) { return new TextDecoder(&quot;utf-8&quot;).decode(bytes); } var esc = &quot;&quot;; for (var j = 0; j &lt; bytes.length; j++) { esc += &quot;%&quot; + (&quot;0&quot; + bytes[j].toString(16)).slice(-2); } return decodeURIComponent(esc); } catch (e) { return b64; } } var L_jsLoading=D(&quot;5q2j5Zyo6I635Y+W6KeS6Imy5YiX6KGoLi4u&quot;);var L_jsNoCharacters=D(&quot;5pyq5om+5Yiw6KeS6Imy77yM6K+356Gu6K6k5bey55m75b2V5Zu95pyN5a6Y572RIHBvZS5nYW1lLnFxLmNvbQ==&quot;);var L_jsNotLoggedIn=D(&quot;55m75b2V5oCB5bey5aSx5pWI5oiW5pyq55m75b2V77ya6K+35YWI5ZyoIHBvZS5nYW1lLnFxLmNvbSDnmbvlvZXlkI7lho3ngrnkuabnrb7jgII=&quot;);var L_jsPickTitle=D(&quot;6K+36YCJ5oup6KaB5a+85Ye655qE6KeS6Imy&quot;);var L_jsStartBtn=D(&quot;5byA5aeL5a+85Ye6&quot;);var L_jsCancelBtn=D(&quot;5Y+W5raI&quot;);var L_jsFetchingItems=D(&quot;5q2j5Zyo6I635Y+W6KOF5aSH44CB6IOM5YyF5LiO5aSp6LWLLi4u&quot;);var L_jsFetchingStash=D(&quot;5q2j5Zyo5oqT5Y+W5LuT5bqT6aG1Li4u&quot;);var L_jsStashPage=D(&quot;5LuT5bqT6aG1&quot;);var L_jsStashLimit=D(&quot;5LuT5bqT6aG16LaF6L+HIDMwIOmhte+8jOWPquWvvOWHuuWJjSAzMCDpobU=&quot;);var L_jsDone=D(&quot;5a+85Ye65a6M5oiQ77yM5bey5byA5aeL5LiL6L295paH5Lu277ya&quot;);var L_jsDoneAlert=D(&quot;5a+85Ye65a6M5oiQ77yM5paH5Lu25bey5byA5aeL5LiL6L29&quot;);var L_jsFailed=D(&quot;5a+85Ye65aSx6LSl77ya&quot;);var L_jsLoginExpired=D(&quot;55m75b2V5bey5aSx5pWI77yINDAx77yJ77yM6K+36YeN5paw55m75b2V5Zu95pyN5a6Y572R5ZCO5YaN6K+V&quot;);var L_jsRequestFailed=D(&quot;6K+35rGC5aSx6LSl&quot;);var L_jsProfileFailed=D(&quot;6I635Y+W6LSm5Y+35L+h5oGv5aSx6LSl77yM57un57ut5bCd6K+V5a+85Ye6&quot;);var L_jsStashFailed=D(&quot;5Lul5LiL5LuT5bqT6aG16I635Y+W5aSx6LSl77yM5bey6Lez6L+H77ya&quot;);var L_jsPreparing=D(&quot;5q2j5Zyo5pW055CG5pWw5o2uLi4u&quot;);var L_jsNoTabs=D(&quot;5LuT5bqT6aG15pWw6YeP5byC5bi477yM5Y+q5a+85Ye656ysIDAg6aG1&quot;); var BASE = &quot;https://poe.game.qq.com&quot;; var STASH_DELAY_MS = 800; var MAX_STASH_PAGES = 30; function request(path, body) { var options = { method: body ? &quot;POST&quot; : &quot;GET&quot;, credentials: &quot;same-origin&quot;, headers: { &quot;X-Requested-With&quot;: &quot;XMLHttpRequest&quot; } }; if (body) { options.headers[&quot;Content-Type&quot;] = &quot;application/x-www-form-urlencoded; charset=UTF-8&quot;; options.body = body; } return fetch(BASE + path, options).then(function (response) { if (!response.ok) { if (response.status === 401) { throw new Error(L_jsLoginExpired); } throw new Error(L_jsRequestFailed + &quot; (&quot; + response.status + &quot;)&quot;); } var contentType = response.headers.get(&quot;content-type&quot;) || &quot;&quot;; if (contentType.indexOf(&quot;html&quot;) &gt;= 0 &amp;&amp; contentType.indexOf(&quot;json&quot;) &lt; 0) { throw new Error(L_jsNotLoggedIn); } return response.json(); }).then(function (data) { if (data &amp;&amp; data.error) { throw new Error(data.message || String(data.error)); } return data; }); } function formBody(values) { var params = new URLSearchParams(); for (var key in values) { var value = values[key]; if (value !== undefined &amp;&amp; value !== null &amp;&amp; value !== &quot;&quot;) { params.set(key, value); } } return params.toString(); } function sleep(ms) { return new Promise(function (resolve) { setTimeout(resolve, ms); }); } function pad2(value) { return (&quot;0&quot; + value).slice(-2); } function stamp() { var now = new Date(); return String(now.getFullYear()) + pad2(now.getMonth() + 1) + pad2(now.getDate()) + &quot;-&quot; + pad2(now.getHours()) + pad2(now.getMinutes()) + pad2(now.getSeconds()); } function safeName(text) { return String(text).replace(/[\\/:*?&quot;&lt;&gt;|]/g, &quot;_&quot;); } function charactersFrom(data) { if (Array.isArray(data)) { return data; } if (data &amp;&amp; Array.isArray(data.characters)) { return data.characters; } if (data &amp;&amp; data.data &amp;&amp; Array.isArray(data.data.characters)) { return data.data.characters; } return []; } var characters = []; try { characters = charactersFrom(await request(&quot;/character-window/get-characters&quot;)); } catch (errorCharacters) { alert(L_jsFailed + &quot; &quot; + errorCharacters.message); return; } if (!characters.length) { alert(L_jsNoCharacters); return; } var accountName = &quot;&quot;; try { var profile = await request(&quot;/api/profile&quot;); if (profile) { accountName = profile.name || profile.accountName || profile.account_name || &quot;&quot;; } } catch (errorProfile) { accountName = &quot;&quot;; } var overlay = document.createElement(&quot;div&quot;); overlay.style.cssText = &quot;position:fixed;inset:0;background:rgba(0,0,0,0.78);z-index:2147483647;display:flex;align-items:center;justify-content:center;font-family:'Microsoft YaHei UI','Microsoft YaHei',sans-serif;&quot;; var panel = document.createElement(&quot;div&quot;); panel.style.cssText = &quot;background:#1e2430;color:#e8eef7;border-radius:10px;padding:22px 24px;width:440px;max-width:92vw;box-shadow:0 18px 48px rgba(0,0,0,0.5);&quot;; var title = document.createElement(&quot;div&quot;); title.style.cssText = &quot;font-size:17px;font-weight:600;margin-bottom:14px;&quot;; title.textContent = L_jsPickTitle; var select = document.createElement(&quot;select&quot;); select.style.cssText = &quot;width:100%;padding:9px 10px;font-size:14px;border-radius:6px;border:1px solid #3a4658;background:#151a23;color:#e8eef7;margin-bottom:12px;&quot;; characters.forEach(function (character) { var option = document.createElement(&quot;option&quot;); option.value = character.name; option.textContent = character.name + &quot; (Lv.&quot; + (character.level || &quot;?&quot;) + &quot; &quot; + (character.class || character.className || &quot;&quot;) + &quot; &quot; + (character.league || &quot;&quot;) + &quot;)&quot;; select.appendChild(option); }); var status = document.createElement(&quot;div&quot;); status.style.cssText = &quot;font-size:12px;line-height:1.6;color:#93a4bb;min-height:18px;margin-bottom:14px;word-break:break-all;&quot;; status.textContent = &quot;&quot;; var row = document.createElement(&quot;div&quot;); row.style.cssText = &quot;display:flex;gap:10px;justify-content:flex-end;&quot;; var cancelButton = document.createElement(&quot;button&quot;); cancelButton.textContent = L_jsCancelBtn; cancelButton.style.cssText = &quot;padding:8px 16px;border-radius:6px;border:1px solid #3a4658;background:#232b38;color:#c8d4e3;cursor:pointer;font-size:13px;&quot;; var startButton = document.createElement(&quot;button&quot;); startButton.textContent = L_jsStartBtn; startButton.style.cssText = &quot;padding:8px 16px;border-radius:6px;border:none;background:#3b82f6;color:#fff;cursor:pointer;font-size:13px;font-weight:600;&quot;; row.appendChild(cancelButton); row.appendChild(startButton); panel.appendChild(title); panel.appendChild(select); panel.appendChild(status); panel.appendChild(row); overlay.appendChild(panel); document.body.appendChild(overlay); cancelButton.onclick = function () { overlay.remove(); }; startButton.onclick = async function () { startButton.disabled = true; cancelButton.disabled = true; startButton.style.opacity = &quot;0.55&quot;; var character = select.value; var selected = null; characters.forEach(function (entry) { if (entry.name === character) { selected = entry; } }); var league = (selected &amp;&amp; selected.league) ? selected.league : &quot;&quot;; var realm = &quot;pc&quot;; var responses = {}; try { status.textContent = L_jsFetchingItems; var body = formBody({ accountName: accountName, character: character, realm: realm }); var itemsResult = await request(&quot;/character-window/get-items&quot;, body); var passivesResult = await request(&quot;/character-window/get-passive-skills&quot;, body); responses.characters = characters; responses.items = itemsResult; responses.passives = passivesResult; status.textContent = L_jsFetchingStash; var stashFirst = await request(&quot;/character-window/get-stash-items&quot;, formBody({ accountName: accountName, league: league, tabIndex: 0, tabs: 1, realm: realm })); responses.stash_tabs = stashFirst; responses.stash_tab_0 = stashFirst; var numTabs = 0; var tabList = (stashFirst &amp;&amp; Array.isArray(stashFirst.tabs)) ? stashFirst.tabs : []; if (stashFirst &amp;&amp; typeof stashFirst.numTabs === &quot;number&quot;) { numTabs = stashFirst.numTabs; } if (!numTabs || numTabs &lt; 1) { numTabs = tabList.length; } if (!numTabs || numTabs &lt; 1) { numTabs = 1; status.textContent = L_jsNoTabs; } if (numTabs &gt; MAX_STASH_PAGES) { numTabs = MAX_STASH_PAGES; status.textContent = L_jsStashLimit; } var failures = []; for (var tabIndex = 1; tabIndex &lt; numTabs; tabIndex++) { status.textContent = L_jsFetchingStash + &quot; &quot; + L_jsStashPage + &quot; &quot; + (tabIndex + 1) + &quot;/&quot; + numTabs; await sleep(STASH_DELAY_MS); try { responses[&quot;stash_tab_&quot; + tabIndex] = await request(&quot;/character-window/get-stash-items&quot;, formBody({ accountName: accountName, league: league, tabIndex: tabIndex, tabs: 1, realm: realm })); } catch (errorTab) { failures.push(tabIndex); } } status.textContent = L_jsPreparing; var bundle = { schema: &quot;poe1cn-browser-export&quot;, capturedAt: new Date().toISOString(), accountName: accountName, character: character, league: league, realm: realm, baseUrl: BASE, responses: responses }; var text = JSON.stringify(bundle); var fileName = &quot;poe1cn-browser-export-&quot; + safeName(character) + &quot;-&quot; + stamp() + &quot;.json&quot;; var blob = new Blob([text], { type: &quot;application/json;charset=utf-8&quot; }); var url = URL.createObjectURL(blob); var anchor = document.createElement(&quot;a&quot;); anchor.href = url; anchor.download = fileName; anchor.style.display = &quot;none&quot;; document.body.appendChild(anchor); anchor.click(); setTimeout(function () { URL.revokeObjectURL(url); if (anchor.parentNode) { anchor.parentNode.removeChild(anchor); } }, 6000); status.textContent = L_jsDone + &quot; &quot; + fileName; overlay.remove(); var doneText = L_jsDoneAlert + &quot;\n&quot; + fileName; if (failures.length) { doneText += &quot;\n&quot; + L_jsStashFailed + &quot; &quot; + failures.join(&quot;, &quot;); } alert(doneText); } catch (error) { startButton.disabled = false; cancelButton.disabled = false; startButton.style.opacity = &quot;1&quot;; status.textContent = L_jsFailed + &quot; &quot; + error.message; alert(L_jsFailed + &quot;\n&quot; + error.message); } }; })();" title="拖我到书签栏" draggable="true">导出流放1国服数据</a>
+<div class="row">
+<button id="copy-code" type="button" data-ok-label="已复制书签代码，可在浏览器里新建书签并把代码粘贴到网址栏" data-fail-label="复制失败：请右键上面的链接，选择“添加到书签”">复制书签代码</button>
+<span id="copy-status" class="muted"></span>
+</div>
+</section>
+
+<section class="panel">
+<h2>使用步骤</h2>
+<ol class="steps">
+<li>1. 用 Chrome / Edge 打开 https://poe.game.qq.com 并登录（任意页面均可）。</li>
+<li>2. 把下面这个按钮拖到浏览器书签栏（也可以右键链接，选择“添加到书签”）。</li>
+<li>3. 在该国服官网页面上点击刚保存的书签，在弹出的窗口里选择要导出的角色。</li>
+<li>4. 等待进度完成：会依次抓取角色装备、背包、天赋和仓库全部页（每页间隔 0.8 秒，最多 30 页）。</li>
+<li>5. 完成后浏览器会自动下载 poe1cn-browser-export-&lt;角色&gt;-&lt;时间&gt;.json 文件。</li>
+<li>6. 回到「流放1国服数据工具」窗口，点「导入浏览器导出文件」，选择刚下载的 JSON 文件。</li>
+</ol>
+</section>
+
+<div class="two-col">
+<section class="panel">
+<h2>导出内容</h2>
+<ul>
+<li>角色列表与账号名</li>
+<li>当前角色的装备、背包、天赋与星团珠宝</li>
+<li>仓库全部页（每页间隔 0.8 秒，最多 30 页）</li>
+<li>只使用当前浏览器的登录态，不读取、不导出任何 Cookie</li>
+</ul>
+</section>
+<section class="panel">
+<h2>使用要求</h2>
+<ul>
+<li>浏览器已登录 poe.game.qq.com（不能是无痕窗口）。</li>
+<li>导出过程中请保持页面在前台，不要关闭标签页。</li>
+<li>仓库页较多时大约需要 10~30 秒。</li>
+</ul>
+</section>
+</div>
+
+<section class="panel warn">
+<h2>安全提示</h2>
+<ul>
+<li>导出的 JSON 只包含游戏数据（角色、物品、天赋、仓库），不包含账号密码或 Cookie。</li>
+<li>请勿把导出文件上传到公开网络。</li>
+</ul>
+</section>
+
+<section class="panel">
+<h2>常见问题</h2>
+<ul>
+<li>如果无法拖动链接：右键链接，选择“添加到书签”，或用「复制书签代码」手动新建书签。</li>
+<li>提示 401 或未登录：先在官网重新登录，再点书签。</li>
+<li>角色列表为空：确认登录的是正确账号，或刷新页面后重试。</li>
+</ul>
+</section>
+
+<section class="panel">
+<h2>导出文件格式（与导入功能严格对应）</h2>
+<p>schema 固定为 poe1cn-browser-export；responses 内的字段与国服接口响应一致，导入后与抓取得到的快照同构。</p>
+<pre>{&quot;schema&quot;:&quot;poe1cn-browser-export&quot;,&quot;capturedAt&quot;:&quot;2026-12-02T12:30:00+08:00&quot;,&quot;accountName&quot;:&quot;YourAccount#0000&quot;,&quot;character&quot;:&quot;YourCharacter&quot;,&quot;league&quot;:&quot;S31赛季&quot;,&quot;realm&quot;:&quot;pc&quot;,&quot;responses&quot;:{&quot;characters&quot;:[...],&quot;items&quot;:{...},&quot;passives&quot;:{...},&quot;stash_tabs&quot;:{...},&quot;stash_tab_0&quot;:{...},&quot;stash_tab_1&quot;:{...}}}</pre>
+</section>
+
+<section class="panel">
+<h2>导入到工具</h2>
+<ul>
+<li>方式一：打开「流放1国服数据工具」→ 点「导入浏览器导出文件」→ 选择刚下载的 JSON。</li>
+<li>方式二：命令行执行 PoE1CN.bat import -Path &quot;&lt;导出的 JSON 文件&gt;&quot;。</li>
+</ul>
+</section>
+
+<footer>页面生成时间 导出国服数据.html | 2026-12-04T14:30:00+08:00 &nbsp;|&nbsp; 流放1国服数据工具 · 浏览器导出书签</footer>
+</div>
+<script>
+(function () {
+var link = document.getElementById("bookmarklet-link");
+var button = document.getElementById("copy-code");
+var status = document.getElementById("copy-status");
+var okText = button.getAttribute("data-ok-label") || "OK";
+var failText = button.getAttribute("data-fail-label") || "FAIL";
+function show(text) {
+status.textContent = text;
+setTimeout(function () { status.textContent = ""; }, 5000);
+}
+button.addEventListener("click", function () {
+var code = link.getAttribute("href") || "";
+var copied = false;
+try {
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(code);
+copied = true;
+}
+} catch (error) { copied = false; }
+if (!copied) {
+try {
+var area = document.createElement("textarea");
+area.value = code;
+area.style.position = "fixed";
+area.style.opacity = "0";
+document.body.appendChild(area);
+area.select();
+document.execCommand("copy");
+document.body.removeChild(area);
+copied = true;
+} catch (error2) { copied = false; }
+}
+show(copied ? okText : failText);
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+    "schema":  2,
+    "snapshotId":  "20261202-112500",
+    "startedAt":  "2026-12-02T11:20:00+08:00",
+    "finishedAt":  "2026-12-02T11:20:40+08:00",
+    "baseUrl":  "https://poe.game.qq.com",
+    "accountName":  "YourAccount#0000",
+    "characterName":  "YourCharacter",
+    "league":  "S31赛季",
+    "realm":  "pc",
+    "ok":  true,
+    "requests":  [
+                     {
+                         "name":  "characters",
+                         "url":  "https://poe.game.qq.com/character-window/get-characters",
+                         "status":  200,
+                         "bytes":  527,
+                         "ms":  230,
+                         "sha256":  "",
+                         "savedAs":  "raw/characters.json"
+                     },
+                     {
+                         "name":  "items",
+                         "url":  "https://poe.game.qq.com/character-window/get-items",
+                         "status":  200,
+                         "bytes":  69689,
+                         "ms":  340,
+                         "sha256":  "",
+                         "savedAs":  "raw/items.json"
+                     },
+                     {
+                         "name":  "passives",
+                         "url":  "https://poe.game.qq.com/character-window/get-passive-skills",
+                         "status":  200,
+                         "bytes":  12466,
+                         "ms":  430,
+                         "sha256":  "",
+                         "savedAs":  "raw/passives.json"
+                     },
+                     {
+                         "name":  "stash_tabs",
+                         "url":  "https://poe.game.qq.com/character-window/get-stash-items",
+                         "status":  200,
+                         "bytes":  9125,
+                         "ms":  200,
+                         "sha256":  "",
+                         "savedAs":  "raw/stash_tabs.json"
+                     }
+                 ],
+    "counts":  {
+                   "characters":  4,
+                   "equipment":  17,
+                   "inventory":  3,
+                   "treeJewels":  7,
+                   "stashTabs":  18,
+                   "stashTabFiles":  22,
+                   "stashItems":  null,
+                   "passives":  116
+               },
+    "errors":  [
+
+               ]
+}

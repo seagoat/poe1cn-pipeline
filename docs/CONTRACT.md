@@ -46,10 +46,21 @@
 
 ## 3. 配置文件 `config.json`
 
+必填只有 `baseUrl` 与 `sessionFile`。
+
+`accountName` / `characterName` **不是输入，是事实**：session.txt 里的 cookie 只属于一个账号，
+`GET /api/profile` 会返回它（`{"uuid":…,"name":"布萊恩#5012"}`），`validate`/`fetch` 每次运行
+先用 `Resolve-CnAccountFromProfile` 解析并覆盖 config 里的值，所以：
+
+- 不写 `accountName` 也能跑；
+- 写了但和 cookie 不一致 → 以 profile 为准（配置项降级为“多账号覆盖”）；
+- **不要手打这个名字**。国服账号名可能是繁体（`布萊恩#5012`），角色名却是简体
+  （`布莱恩的丝瓜`），错一个字符 `get-characters` 就回 403，而报错文案看起来像会话失效。
+
 ```json
 {
   "baseUrl": "https://poe.game.qq.com",
-  "accountName": "YourAccount#0000",
+  "accountName": "",
   "characterName": "YourCharacter",
   "league": "S31赛季",
   "realm": "pc",
